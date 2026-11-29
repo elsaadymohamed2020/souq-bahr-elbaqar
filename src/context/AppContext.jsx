@@ -245,12 +245,12 @@ export function AppProvider({ children }) {
   const getWhatsAppBookingLink = (product) => {
     const finalPrice = getFinalPrice(product);
     const text = `السلام عليكم يا حاج، عايز أحجز القطعة ${product.code} (${product.name}) بسعر ${formatPrice(finalPrice)} جنيه، فرع ${product.branch}. هل لسه متاحة؟`;
-    return `https://wa.me/201034052401?text=${encodeURIComponent(text)}`;
+    return `https://wa.me/201000000000?text=${encodeURIComponent(text)}`;
   };
 
   const getGeneralWhatsAppLink = (customText) => {
     const text = customText || 'السلام عليكم، عندي استفسار بخصوص المعروض في سوق بحر البقر الكبير';
-    return `https://wa.me/201034052401?text=${encodeURIComponent(text)}`;
+    return `https://wa.me/201000000000?text=${encodeURIComponent(text)}`;
   };
 
   // Catalog filter helpers
@@ -535,7 +535,7 @@ export function AppProvider({ children }) {
     } else {
       text = `السلام عليكم يا حاج، بخصوص اللوط (${deal.code}: ${deal.title}) المعروض بـ ${formatPrice(deal.totalPrice)} جنيه، هل الصفقة لسه متاحة ولا حد بيعاين فيها؟`;
     }
-    return `https://wa.me/201034052401?text=${encodeURIComponent(text)}`;
+    return `https://wa.me/201000000000?text=${encodeURIComponent(text)}`;
   };
 
   // Shopping Cart & Calculation Logic
@@ -620,7 +620,7 @@ export function AppProvider({ children }) {
       .map((item, idx) => `${idx + 1}. ${item.product.name} (كود: ${item.product.code}) - كمية: ${item.quantity} - السعر: ${formatPrice(item.subtotal)} ج`)
       .join('\n');
     const text = `السلام عليكم يا حاج، عايز أطلب المنتجات دي من الموقع:\n\n${itemsText}\n\nالإجمالي المطلوب: ${formatPrice(cartTotal)} جنيه مصري.\nالاسم: ${customerInfo.name || 'عميل المتجر الإلكتروني'}\nرقم الموبايل: ${customerInfo.phone || ''}\nطريقة الاستلام: ${customerInfo.deliveryMethod || 'استلام من الفرع'}\nالعنوان/المدينة: ${customerInfo.address || 'بدون'}\nملاحظات: ${customerInfo.notes || 'لا يوجد'}\nهل المنتجات جاهزة للشحن أو الاستلام؟`;
-    return `https://wa.me/201034052401?text=${encodeURIComponent(text)}`;
+    return `https://wa.me/201000000000?text=${encodeURIComponent(text)}`;
   };
 
   const processPayment = ({ customerName, phone, deliveryMethod, address, paymentMethod, notes, installmentMonths, transferRef }) => {
