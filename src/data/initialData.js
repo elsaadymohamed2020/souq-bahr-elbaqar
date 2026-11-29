@@ -22,8 +22,8 @@ export const BRANCHES = [
     locationName: "بحر البقر",
     address: "قرية 3 بحر البقر، بجوار المسجد الكبير، على الطريق، مركز الحسينية، محافظة الشرقية",
     hours: "يومياً من 9 صباحاً حتى 5 مساءً",
-    phone: "01034052401",
-    phoneDisplay: "010 3405 2401",
+    phone: "01000000000",
+    phoneDisplay: "010 0000 0000",
     mapUrl: "https://maps.app.goo.gl/fhwNC2Zct37i7MXb9",
     featured: true,
   },
@@ -41,7 +41,7 @@ export const BRANCHES = [
 ];
 
 export const OFFICIAL_NUMBERS = [
-  { number: "01034052401", display: "010 3405 2401", label: "رقم الحجز والاستفسارات (واتساب / هاتف)", isMain: true },
+  { number: "01000000000", display: "010 0000 0000", label: "رقم الحجز والاستفسارات (واتساب / هاتف)", isMain: true },
   { number: "01037509694", display: "010 3750 9694", label: "فرع الصالحية الجديدة", isMain: false },
   { number: "01063403050", display: "010 6340 3050", label: "خدمة العملاء والمتابعة", isMain: false },
 ];
@@ -194,7 +194,7 @@ export const DEFAULT_CONVERSATIONS = [
       { f: "c", t: "فين المكان بالظبط يا غالي؟ أنا مسافر وجاي من المعادي مخصوص.", tm: "10:37" },
       {
         f: "bot",
-        t: "أهلاً يا كريم، منورنا مقدماً!\nفرع الصالحية الجديدة على الخريطة: maps.app.goo.gl/LhtYGJDiZQWQ2QDh7\nفرع بحر البقر الرئيسي: قرية 3 بجوار المسجد الكبير مركز الحسينية: maps.app.goo.gl/fhwNC2Zct37i7MXb9\nالمواعيد يومياً من 9 الصبح لـ 5 المغرب، ورقم الحجز: 01034052401.",
+        t: "أهلاً يا كريم، منورنا مقدماً!\nفرع الصالحية الجديدة على الخريطة: maps.app.goo.gl/LhtYGJDiZQWQ2QDh7\nفرع بحر البقر الرئيسي: قرية 3 بجوار المسجد الكبير مركز الحسينية: maps.app.goo.gl/fhwNC2Zct37i7MXb9\nالمواعيد يومياً من 9 الصبح لـ 5 المغرب، ورقم الحجز: 01000000000.",
         tm: "10:37",
       },
     ],
