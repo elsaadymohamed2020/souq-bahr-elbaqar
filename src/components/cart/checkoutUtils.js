@@ -34,7 +34,7 @@ export function phoneError(value, { emptyMessage = 'اكتب رقم موبايل
   return null;
 }
 
-/** 01034052401 -> 010 3405 2401 */
+/** 01000000000 -> 010 0000 0000 */
 export function formatPhone(value = '') {
   const v = String(value);
   if (v.length !== 11) return v;
