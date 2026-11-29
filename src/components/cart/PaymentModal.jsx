@@ -598,7 +598,7 @@ export default function PaymentModal() {
         حوّل على الأرقام الرسمية دي بس
       </p>
       <div className="grid gap-2">
-        <CopyRow label="فودافون كاش وأي محفظة" value={mainNumber?.number || '01034052401'} display={mainNumber?.display || '010 3405 2401'} />
+        <CopyRow label="فودافون كاش وأي محفظة" value={mainNumber?.number || '01000000000'} display={mainNumber?.display || '010 0000 0000'} />
         <CopyRow label="إنستاباي" value="souq-bahr-elbaqar@instapay" />
       </div>
       <div className="grid gap-3 sm:grid-cols-2">
