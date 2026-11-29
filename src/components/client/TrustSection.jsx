@@ -94,8 +94,8 @@ export default function TrustSection() {
 
           <div className="mt-3 flex flex-wrap items-center gap-2 text-xs text-slate-400">
             <span>جرّب:</span>
-            <button type="button" onClick={() => tryNumber('010 3405 2401')} className="num rounded-full border border-white/15 px-3 py-1.5 font-bold text-slate-200 hover:bg-white/10" dir="ltr">
-              010 3405 2401
+            <button type="button" onClick={() => tryNumber('010 0000 0000')} className="num rounded-full border border-white/15 px-3 py-1.5 font-bold text-slate-200 hover:bg-white/10" dir="ltr">
+              010 0000 0000
             </button>
             <button type="button" onClick={() => tryNumber('011 2233 4455')} className="num rounded-full border border-white/15 px-3 py-1.5 font-bold text-slate-200 hover:bg-white/10" dir="ltr">
               011 2233 4455
