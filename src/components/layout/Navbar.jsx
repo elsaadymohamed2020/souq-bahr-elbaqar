@@ -251,14 +251,14 @@ export default function Navbar() {
           <BranchPicker />
 
           <a
-            href="tel:01034052401"
+            href="tel:01000000000"
             className="hidden h-11 shrink-0 items-center gap-2 rounded-xl px-2.5 transition-colors hover:bg-surface-2 lg:flex"
           >
             <Phone className="h-5 w-5 text-emerald-600" aria-hidden="true" />
             <span className="leading-tight">
               <span className="block text-[10px] font-semibold text-fg-subtle">اتصل بينا</span>
               <span className="num block font-heading text-xs font-black text-fg" dir="ltr">
-                010 3405 2401
+                010 0000 0000
               </span>
             </span>
           </a>
