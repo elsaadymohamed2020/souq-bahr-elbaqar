@@ -7,8 +7,8 @@ export const PITCH = {
   // Your name and WhatsApp number (international format, digits only, e.g. 2010XXXXXXXX).
   // While these stay as placeholders, the tour's final "contact me" button stays hidden.
   devName: 'محمد صلاح',
-  devPhone: '201092700628',
-  devPhoneDisplay: '0109 270 0628',
+  devPhone: '201000000000',
+  devPhoneDisplay: '0100 000 0000',
 };
 
 export const isDevContactSet = () => /^\d{10,15}$/.test(PITCH.devPhone) && !PITCH.devName.includes('[');
